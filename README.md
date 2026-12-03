@@ -7,4 +7,4 @@ Proyecto desarrollado en el Laboratorio de Física Atómica y Molecular (LAMP), 
 ## Arquitectura del circuito
 
 ```text
-LM399 (6,95 V) ─► Puente de Wheatstone (NTC 10 kΩ) ─► INA114 (G ≈ 11,6) ─► Controlador PI (OP27) ─► AD711 + IRF530/IRF5305 ─► R_lim (33 Ω) + Peltier (Marlow RC 3-6)
+LM399 (6,95 V) ─► Puente de Wheatstone (NTC 10 kΩ) ─► INA114 ─► Controlador PI (OP27) ─► AD711 + IRF530/IRF5305 ─► R_lim (33 Ω) + Peltier (Marlow RC 3-6)
